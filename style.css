@@ -1,0 +1,697 @@
+jd_01i01i
+jd_01i01i
+Демонстрирует свой экран
+
+Jumaev — 16:52
+Jumaev
+ начинает звонок. — 16:53
+Jumaev — 17:33
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section {
+  display: block;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: '';
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  container-type: inline-size;
+}
+Wordle
+БОТ
+ — 17:38
+Jumaev was playing 
+1 finished game of Wordle
+Jumaev — 17:53
+const URL = document.getElementById('url');
+const NAME = document.getElementById('name');
+const PRICE = document.getElementById('price');
+const BTN = document.getElementById('btn');
+
+const RESULT = document.getElementById('result');
+const MAIN_CARDS = document.querySelector('.main-cards');
+let PRODUCT = JSON.parse(localStorage.getItem('product'))  [];
+
+BTN.addEventListener('click', () => {
+  ADD_DATA();
+  RENDER_PRODUCT(PRODUCT);
+});
+
+function ADD_DATA() {
+  if (
+    URL.value.trim() === '' 
+
+    NAME.value.trim() === '' ||
+    PRICE.value.trim() === ''
+  ) {
+    RESULT.textContent = 'Один из полей не заполнен';
+    return;
+  }
+
+  const newProduct = {
+    id: Math.floor(Math.random() * 1000),
+    image: URL.value,
+    name: NAME.value,
+    price: PRICE.value,
+  };
+  PRODUCT.push(newProduct);
+  localStorage.setItem('product', JSON.stringify(PRODUCT));
+
+  URL.value = '';
+  NAME.value = '';
+  PRICE.value = '';
+  RESULT.textContent = '';
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="container">
+            <div class="header">
+                <img src="./img/header-logo.svg" alt="Logo">
+                <nav>
+                    <ul>
+                        <li>
+                            <a href="./menu.html">Menu</a>
+                        </li>
+                        <li>
+                            <a href="#">Orders</a>
+                        </li>
+                        <li>
+                            <a href="./admin.html">Admin</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section id="mainContent">
+        <div class="container">
+            <div class="mainContent">
+                <h1>CREATE PRODUCT</h1>
+                <div class="main-data">
+                    <input type="text" placeholder="photo link URL" id="url">
+                    <input type="text" placeholder="food name" id="name">
+                    <input type="text" placeholder="price" id="price">
+                    <button id="btn">create</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./admin.js"></script>
+</body>
+
+</html>
+jd_01i01i — 18:06
+Jumaev — 18:06
+.
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+article,
+aside,
+... (осталось: 210 строк)
+
+style.css
+4 кб
+﻿
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  font-size: 100%;
+  vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+main,
+menu,
+nav,
+section {
+  display: block;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote::before,
+blockquote::after,
+q::before,
+q::after {
+  content: '';
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  container-type: inline-size;
+}
+
+#header {
+  padding: 20px 0;
+  background: white;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  nav {
+    ul {
+      display: flex;
+      align-items: center;
+      gap: 70px;
+      li {
+        font-weight: 500;
+        font-size: 24px;
+      }
+      li:active {
+        color: #bd1d1d;
+      }
+    }
+  }
+}
+
+#main {
+  padding: 30px 0;
+  background: #95b9c9;
+  height: 100%;
+}
+
+.main {
+  h1 {
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+}
+
+#mainContent {
+  padding: 20px 0;
+  background: #95b9c9;
+  height: 100vh;
+}
+
+.mainContent {
+  h1 {
+    font-weight: 500;
+    font-size: 32px;
+    color: #000;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+}
+
+.main-data {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  input {
+    width: 400px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 22px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #d9d9d9;
+  }
+
+  button {
+    font-weight: 500;
+    font-size: 36px;
+    padding: 6px 40px;
+    border: none;
+    border-radius: 10px;
+    background: #ddaa27;
+    color: white;
+    margin-top: 20px;
+  }
+}
+
+.main-cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  background: #d9d9d9;
+  padding: 10px;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  width: 340px;
+  height: 280px;
+  border-radius: 10px;
+  h2 {
+    font-weight: 500;
+    color: #000;
+    font-size: 24px;
+  }
+  p {
+    font-weight: 500;
+    font-size: 24px;
+    color: #000;
+  }
+  button {
+    font-weight: 500;
+    font-size: 20px;
+    padding: 5px 35px;
+    background: #ddaa27;
+    color: white;
+    border: none;
+    border-radius: 10px;
+  }
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 120px;
+}
+
